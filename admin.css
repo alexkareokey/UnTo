@@ -1,0 +1,28 @@
+#dailySales {
+  background: #fff;
+  padding: 20px;
+  border-radius: 14px;
+  margin-bottom: 30px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.sale-day {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.sale-day:last-child {
+  border-bottom: none;
+}
+
+.sale-date {
+  font-weight: bold;
+  color: #555;
+}
+
+.sale-total {
+  color: #667eea;
+  font-weight: bold;
+}

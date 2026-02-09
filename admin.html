@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<h1>Admin Dashboard</h1>
+
+<h2>Daily Sales Summary</h2>
+<div id="dailySales"></div>
+
+<h2>Orders</h2>
+<div id="adminOrders"></div>
+
+<form id="productForm">
+  <input placeholder="Name" id="name" required>
+  <input placeholder="Price" id="price" type="number" required>
+  <input placeholder="Image URL" id="img" required>
+
+  <select id="category">
+    <option value="apparel">Apparel</option>
+    <option value="shoes">Shoes</option>
+  </select>
+
+  <input placeholder="Sizes (comma separated)" id="sizes" required>
+  <button>Add Product</button>
+</form>
+
+<script src="admin.js"></script>
+</body>
+</html>
